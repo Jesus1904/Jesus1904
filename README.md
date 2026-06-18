@@ -19,10 +19,10 @@
 - GitHub Actions
 
 ## 📈 Stats GitHub
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Jesus1904&show_icons=true&theme=tokyonight)
 
 ## 🔥 Streak
-![GitHub Streak](https://streak-stats.demolab.com?user=TU_USUARIO&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com?user=Jesus1904&theme=tokyonight)
 
 ## 📫 Contacto
 - GitHub: https://jeqp1904@gmail.com
